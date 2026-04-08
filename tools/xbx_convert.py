@@ -333,12 +333,44 @@ def _pixel_to_rgba(fmt: int, src: bytes, off: int) -> Tuple[int, int, int, int]:
 # ---------------------------------------------------------------------------
 # Decode entry point
 # ---------------------------------------------------------------------------
+def _detect_renamed_image(data: bytes) -> str | None:
+    """If `data` looks like a standard image format that's been renamed to .xbx,
+    return a friendly name for it. Otherwise None."""
+    if len(data) < 8:
+        return None
+    if data.startswith(b"\x89PNG\r\n\x1a\n"):
+        return "PNG"
+    if data[:3] == b"\xff\xd8\xff":
+        return "JPEG"
+    if data[:6] in (b"GIF87a", b"GIF89a"):
+        return "GIF"
+    if data[:2] == b"BM":
+        return "BMP"
+    if data[:4] == b"DDS ":
+        return "DDS (DirectDraw Surface)"
+    if data[:4] == b"RIFF" and data[8:12] == b"WEBP":
+        return "WebP"
+    if data[:4] == b"\x00\x00\x01\x00":
+        return "ICO"
+    # TGA has no header magic but a footer signature
+    if data[-18:-2] == b"TRUEVISION-XFILE":
+        return "TGA"
+    return None
+
+
 def parse_xbx_header(data: bytes):
     if len(data) < XPR_HEADER_SIZE:
         raise ValueError("file too small to contain XPR_HEADER")
     magic, total, header = struct.unpack_from("<III", data, 0)
     if magic != XPR_MAGIC:
-        raise ValueError(f"bad magic 0x{magic:08X} (expected 0x{XPR_MAGIC:08X})")
+        renamed = _detect_renamed_image(data)
+        if renamed:
+            raise ValueError(
+                f"this file is a {renamed}, not an XPR0 .xbx — looks like it "
+                f"was renamed. To turn it into a real .xbx, run: "
+                f"`xbx_convert.py encode <file> <output.xbx>`"
+            )
+        raise ValueError(f"bad magic 0x{magic:08X} (expected 0x{XPR_MAGIC:08X} 'XPR0')")
     if header < XPR_HEADER_SIZE + 20:
         raise ValueError(f"header too small ({header})")
 
