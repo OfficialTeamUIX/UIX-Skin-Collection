@@ -1,0 +1,9 @@
+Hi, put these in yr skin dir renamed to "texture.xbx"
+
+eg: rename bluetex.xbx to texture.xbx and put in blue skin folder with all the other skin files for blue.
+
+please give cred if u use em - they are all made from scratch and _good_ textures are not easy to create.
+
+but enjoy! :)
+
+gas

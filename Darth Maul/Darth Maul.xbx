@@ -1,0 +1,254 @@
+########################################################
+# Skin Name : Darth Maul
+# File build by 'Material Configurer Professional 1.3.1'
+# DiGiTaL BLo0D
+########################################################
+[SkinInfo]
+Author=Tru@ce
+SkinName=Darth Maul
+DateCreated=6-8-2005
+Version=Final
+MadeUsing=MCP, Photoshop, Bundler, xbx2dds2img, Notepad
+Credits=;-)
+
+[InnerWall_01]
+ColorA=	180, 180, 180, 35
+ColorB=	255, 255, 255, 62
+[InnerWall_02]
+ColorA=	255, 255, 255, 0
+ColorB=	255, 255, 255, 0
+[Material #1334]
+Color= 192, 192, 192, 0
+[XBOXgreendark]
+Color= 183, 0, 0, 185
+[XBOXgreen]
+Color= 255, 255, 255, 185
+[XBoxGreen2]
+Color= 255, 255, 255, 185
+[GameHilite33]
+Color= 255, 255, 0, 202
+[Nothing]
+Color= 192, 192, 192, 0
+[NavType]
+Color= 234, 234, 234, 185
+[RedType]
+Color= 255, 0, 0, 176
+[XBoxGreen]
+Color= 255, 255, 255, 185
+[Type]
+Color= 255, 255, 255, 185
+[Typesdsafsda]
+Color= 255, 255, 255, 185
+[Material #133]
+Color= 255, 255, 255, 185
+[Material #1335]
+Color= 255, 255, 255, 185
+[Material #133511]
+Color= 252, 252, 252, 185
+[Material #1336]
+Color= 0, 0, 0, 0
+[HilightedType]
+Color= 255, 255, 255, 202
+[XBoxGreenq]
+Color= 217, 0, 0, 185
+[Black80]
+Color= 121, 0, 0, 26
+[CellEgg/Partsw]
+Color= 255, 255, 255, 0
+[CellEgg/Partsz]
+Color= 168, 168, 168, 185
+[Material #108]
+Color= 255, 255, 255, 0
+[ItemsType]
+Color= 192, 192, 192, 185
+[GameHiliteMemory]
+Color= 255, 255, 0, 185
+[red]
+Color= 255, 0, 0, 167
+[FlatSurfaces]
+ColorA=	198, 0, 0, 167
+ColorB=	0, 0, 0, 0
+[FlatSurfacesSelected]
+ColorA=	255, 255, 0, 114
+ColorB=	192, 192, 192, 0
+[FlatSurfacesMemory]
+ColorA=	0, 0, 0, 132
+ColorB=	0, 0, 0, 132
+[DarkSurfaces]
+ColorA=	149, 0, 0, 62
+ColorB=	0, 0, 0, 0
+[DarkSurfaces2]
+ColorA=	255, 0, 0, 255
+ColorB=	0, 0, 0, 0
+[FlatSurfaces2sided]
+ColorA=	185, 0, 0, 53
+ColorB=	0, 0, 0, 35
+[DetailLegSkin_Inner]
+ColorA=	192, 192, 192, 255
+ColorB=	192, 192, 192, 0
+[Screen]
+ColorA=	0, 0, 0, 26
+ColorB=	0, 0, 0, 26
+[Spout]
+ColorA=	192, 192, 192, 0
+ColorB=	192, 192, 192, 0
+[NavType34]
+ColorA=	192, 192, 192, 0
+ColorB=	192, 192, 192, 0
+[MetaFlatSurfaces]
+ColorA=	198, 0, 0, 229
+ColorB=	0, 0, 0, 26
+[SC_SavedGame_Row01]
+ColorA=	255, 255, 0, 97
+ColorB=	192, 192, 192, 0
+[HK_SavedGame_Row01]
+ColorA=	254, 164, 65, 123
+ColorB=	255, 255, 255, 0
+[SavedEgg_Selected]
+ColorA=	192, 192, 192, 255
+ColorB=	192, 192, 192, 0
+[FlatUnselected]
+ColorA=	191, 0, 0, 106
+ColorB=	192, 192, 192, 0
+[Mem_InnerWall_Outer]
+ColorA=	255, 255, 0, 123
+ColorB=	192, 192, 192, 0
+[SavedGameEgg]
+ColorA=	192, 192, 192, 255
+ColorB=	192, 192, 192, 0
+[GameMenuEgg]
+ColorA=	255, 217, 0, 185
+ColorB=	0, 0, 0, 0
+[Shell]
+ColorA=	255, 255, 0, 132
+ColorB=	230, 0, 0, 35
+[Material #133sdsfdsf]
+ColorA=	255, 0, 0, 9
+ColorB=	192, 192, 192, 0
+[IconParts]
+ColorA=	255, 0, 0, 97
+ColorB=	0, 0, 0, 0
+[IconParts1]
+ColorA=	255, 0, 0, 97
+ColorB=	0, 0, 0, 0
+[MU1Pod_HL]
+ColorA=	255, 255, 0, 88
+ColorB=	0, 0, 0, 35
+[MU1Pod]
+ColorA=	232, 0, 0, 141
+ColorB=	0, 0, 0, 18
+[GamePodb]
+ColorA=	198, 0, 0, 141
+ColorB=	0, 0, 0, 0
+[GamePod]
+ColorA=	198, 0, 0, 79
+ColorB=	0, 0, 0, 9
+[JwlSrfc01/InfoPnls]
+ColorA=	206, 206, 206, 114
+ColorB=	69, 69, 69, 9
+[MenuCell]
+ColorA=	255, 255, 0, 149
+ColorB=	196, 0, 0, 26
+[Wireframe]
+ColorA=	192, 192, 192, 0
+ColorB=	63, 94, 129, 0
+[Tubes]
+ColorA=	191, 0, 0, 106
+ColorB=	255, 255, 0, 88
+[JewelSurface02/PodMesh]
+ColorA=	255, 255, 0, 255
+ColorB=	0, 0, 0, 0
+[TubesFade]
+ColorA=	193, 0, 0, 106
+ColorB=	255, 255, 0, 88
+[TubesQ]
+ColorA=	255, 255, 255, 0
+ColorB=	255, 255, 255, 0
+[EmptyMU]
+ColorA=	192, 192, 192, 88
+ColorB=	255, 255, 255, 70
+[Tube]
+ColorA=	193, 0, 0, 106
+ColorB=	255, 255, 0, 88
+[MemoryHeader]
+ColorA=	217, 0, 0, 149
+ColorB=	0, 0, 0, 35
+[EggGlow]
+ColorA=	255, 255, 0, 0
+ColorB=	225, 118, 0, 0
+[ButtonGlow]
+ColorA=	255, 0, 0, 0
+ColorB=	255, 255, 0, 0
+[gradient]
+ColorA=	192, 192, 192, 0
+ColorB=	255, 255, 255, 0
+[CellWallStructure]
+ColorA=	192, 192, 192, 0
+ColorB=	255, 255, 255, 0
+[FlatSrfc/PodParts]
+ColorA=	198, 0, 0, 132
+ColorB=	0, 0, 0, 0
+[Cell_Light]
+ColorA=	198, 0, 0, 97
+ColorB=	0, 0, 0, 18
+[Cell_Light/LegSkin]
+ColorA=	198, 0, 0, 79
+ColorB=	0, 0, 0, 18
+[CellEgg/Parts]
+ColorA=	255, 255, 0, 88
+ColorB=	206, 0, 0, 9
+[GameEgg]
+ColorA=	255, 217, 62, 79
+ColorB=	0, 0, 0, 0
+[FlatSurfaces2sided3]
+ColorA=	192, 192, 192, 255
+ColorB=	255, 255, 255, 0
+[console_hilite]
+ColorA=	192, 192, 192, 0
+ColorB=	255, 255, 255, 0
+[EggGlowPulse]
+ColorA=	206, 0, 0, 0
+ColorB=	255, 255, 23, 0
+[Metal_Chrome]
+ColorA=	255, 255, 0, 123
+ColorB=	221, 111, 0, 26
+[Tvbox]
+ColorA=	255, 255, 0, 114
+ColorB=	221, 111, 0, 35
+[AudioCD]
+ColorA=	229, 229, 229, 40
+ColorB=	229, 229, 229, 180
+[PanelBacking_01]
+Color= 213, 0, 0, 0
+[PanelBacking_02]
+Color= 0, 0, 0, 0
+[PanelBacking_03]
+Color= 170, 0, 0, 0
+[PanelBacking_04]
+Color= 100, 0, 0, 0
+[NameBacking]
+Color= 206, 0, 0, 0
+[ModeBacking]
+Color= 198, 0, 0, 0
+[SavedGameBacking]
+Color= 255, 0, 0, 0
+[MemManMetaBacking]
+Color= 0, 0, 0, 0
+[DarkenBacking]
+Color= 198, 0, 0, 0
+[TextBacking]
+Color= 217, 0, 0, 0
+[MetaBacking]
+Color= 193, 0, 0, 0
+[DarkenBackingDark]
+Color= 198, 0, 0, 0
+[GameHilite]
+Color= 255, 255, 255, 185
+[PanelBacking]
+Color= 100, 0, 0, 0
+[Keyboard]
+ColorA= 255, 255, 0, 147
+ColorB=	198, 0, 0, 40
+ColorC=	202, 0, 0, 40
+ColorD=	229, 229, 229, 0
+# EOF

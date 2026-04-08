@@ -1,0 +1,75 @@
+Paste this right above modded_orb transform in mainmenu.xip/default.xap
+
+DEF LeftPill Transform
+ {
+  children
+         [
+            Spinner
+            {
+              rpm 2
+              axis 2 2 2
+              children
+              [
+           
+                      Shape
+                      {
+                          appearance Appearance
+                            {
+                               material MaxMaterial
+                               {
+                                name "EggGlowPulse"
+                                }        
+                            }                          
+                        geometry Mesh { url "leftpill.xm" }
+     
+           
+                       }
+                    ]
+                }
+            ]         
+      
+  rotation -0.993700 -0.088440 0.068970 -1.576000
+  scale 43.000000 43.000000 43.000000 
+  scaleOrientation 0.036530 0.975200 0.218400 -0.396500
+  translation -54.880000 -15.100000 29.980000
+ } 
+
+       DEF RightPill Transform
+ {
+  children
+         [
+            Spinner
+            {
+              rpm 2
+              axis 2 2 2
+              children
+              [
+           
+                      Shape
+                      {
+                          appearance Appearance
+                          {
+                               material MaxMaterial
+                               {
+                                  name "MenuCell"
+        
+                               }
+       
+                               
+                          } 
+       
+                          
+     `                      geometry Mesh { url "rightpill.xm" }
+     
+           
+                        }
+                    ]
+                }
+            ]   
+           
+      
+  rotation -0.993700 -0.088440 0.068970 -1.576000
+  scale 43.000000 43.000000 43.000000 
+  scaleOrientation 0.036530 0.975200 0.218400 -0.396500
+  translation -54.880000 -15.100000 29.980000
+ } 

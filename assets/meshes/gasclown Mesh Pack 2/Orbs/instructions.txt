@@ -1,0 +1,151 @@
+1.  Rename the orb of your choice to "OrbCell-FACES.xm"
+
+2.  For best results, open mainmenu.xip with Winxip, then edit the very bottom of default.xap with notepad or simlar to look like this:
+
+......................................................
+DEF Modded_Orb Transform
+		{
+			children
+        		[
+          			Spinner
+          			{
+            			rpm 2
+            			axis 0 0 2
+            			children
+            			[
+            
+                    			Shape
+                    			{
+                        			appearance Appearance
+                        			{
+                            				material MaxMaterial
+                            				{
+                              					name "MenuCell"
+                                                		
+								 
+                            				}
+								
+                           					
+                        			} 
+								
+                        			
+						            geometry Mesh { url "OrbCell-FACES.xm" }
+						
+            
+                    				}
+            				]
+            			}
+       			]   
+            
+    			
+			rotation -0.993700 -0.088440 0.068970 -1.576000
+			scale 0 0 0 
+			scaleOrientation 0.036530 0.975200 0.218400 -0.396500
+			translation -54.880000 -15.100000 29.980000
+		} 
+
+/*
+		DEF Modded_Orb Transform
+		{
+			children
+			[
+				Spinner
+				{
+					rpm 7.75
+					axis 0 2 2
+					children
+					[
+						Shape
+						{
+							appearance Appearance
+							{
+								material MaxMaterial { name "InnerWall_01" }
+								texture ImageTexture
+								{
+									alpha true
+									url "orbcellwall.xbx"
+								} 
+							}
+							geometry Mesh { url "OrbCell-FACES.xm" }
+						}
+					]
+				}
+				Spinner
+				{
+					rpm 7.75
+					axis 2 2 0
+					children
+					[
+						Shape
+						{
+							appearance Appearance
+							{
+								material MaxMaterial { name "InnerWall_01" }
+								texture ImageTexture
+								{
+									alpha true
+									url "orbcellwall.xbx"
+								}
+							}
+							geometry Mesh { url "OrbCell-FACES.xm" }
+						}
+					]
+				}
+				Spinner
+				{
+					rpm 7.75
+					axis 2 0 2
+					children
+					[
+						Shape
+						{
+							appearance Appearance
+							{
+								material MaxMaterial { name "InnerWall_01" }
+								texture ImageTexture
+								{
+									alpha true
+									url "orbcellwall.xbx"
+								}
+							}
+							geometry Mesh { url "OrbCell-FACES.xm" }
+						}
+					]
+				}
+				Spinner
+				{
+					rpm 5
+					children
+					[
+						Shape
+						{
+							appearance Appearance
+							{
+								material MaxMaterial { name "InnerWall_01" }
+								texture ImageTexture
+								{
+									alpha true
+									url "orbcellwall.xbx"
+								}
+							}
+							geometry Mesh { url "OrbCell-FACES.xm" }
+						}
+					]
+				}
+			]
+			rotation -0.993700 -0.088440 0.068970 -1.576000
+			//scale 47.000000 47.000000 47.000000 
+			scale 0 0 0
+			//scale 43.000000 43.000000 43.000000 
+			scaleOrientation 0.036530 0.975200 0.218400 -0.396500
+			translation -54.880000 -15.100000 29.980000
+		}//DEF Modded_Orb Transform*/
+	]
+		
+}//DEF theMainMenuCam Transform 
+..............................................
+
+3. Insert the edited .xap back into the .xip.
+
+4. Insert the new orb into the xip , save, send to xbox.
+

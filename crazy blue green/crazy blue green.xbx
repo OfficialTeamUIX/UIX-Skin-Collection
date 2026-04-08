@@ -1,0 +1,375 @@
+#
+#
+#
+#
+#	Xbox Dash Skin Material Data
+#
+#	Skin Name - MS Dash - Green
+#
+#	
+#	example...
+#	[Some Material Name]		<-- Material Name
+#	ColorA=red,green,blue,alpha		<-- Values for material color 1 - usually side faces color
+#	ColorB=red,green,blue,alpha		<-- Values for material color 1 - usually front faces color
+#	
+#	BGMesh can be set to "dna", "spirals", "chains", or "off"
+#	BGMeshAlpha can be any number between 0 and 1 (0 being invisible)
+#
+
+[SkinInfo]
+Author=kermit
+DateCreated=
+Version=1.0
+MadeUsing=
+Credits=my vision of cannabis skin
+
+[BGMesh]
+BGMesh1-rpm=2
+BGMesh2-rpm=2
+BGMesh3-rpm=2
+BGMesh=spirals
+BGMeshAlpha=.75
+
+[InnerWall_01]
+ColorA=0, 2, 155, 255
+ColorB=2, 155, 2, 255
+
+[InnerWall_02]
+ColorA=0, 0, 0, 0
+ColorB=0, 0, 0, 0
+
+[Wireframe]
+ColorA=100, 170, 10, 100
+ColorB=125, 198, 34, 0
+
+[CellEgg/Parts]
+ColorA=0, 0, 80, 160
+ColorB=0, 255, 0, 0
+
+[GameEgg]
+ColorA=0, 0, 80, 160
+ColorB=0, 255, 0, 0
+
+[FlatSurfaces2sided3]
+ColorA=0, 0, 60, 120
+ColorB=0, 60, 0, 60
+
+[console_hilite]
+ColorB=229, 229, 229, 255
+ColorA=0, 0, 29, 10
+
+[Metal_Chrome]
+ColorA=0, 0, 29, 10
+ColorB=229, 229, 229, 255
+
+[Tvbox]
+ColorA=0, 0, 29, 10
+ColorB=229, 229, 229, 255
+
+[AudioCD]
+ColorA=0, 0, 29, 10
+ColorB=229, 229, 229, 180
+
+[EggGlowPulse]
+ColorA=2, 155, 0, 0
+ColorB=2, 155, 1, 228
+
+[EggGlow]
+ColorA=2, 155, 0, 0
+ColorB=2, 155, 1, 228
+
+[ButtonGlow]
+ColorA=2, 155, 0, 0
+ColorB=2, 155, 1, 228
+
+[gradient]
+ColorA=1, 155, 0, 51
+ColorB=0, 0, 0, 0
+
+[CellWallStructure]
+ColorA=100, 255, 67, 51
+ColorB=0, 255, 18, 0
+
+[FlatSrfc/PodParts]
+ColorA=0, 0, 50, 51
+ColorB=0, 255, 0, 0
+
+[Cell_Light]
+ColorA=0, 0, 100, 51
+ColorB=0, 255, 18, 0
+
+[Cell_Light/LegSkin]
+ColorA=0, 0, 100, 51
+ColorB=0, 255, 18, 0
+
+[Tubes]
+ColorA=22, 210, 13, 215
+ColorB=7, 104, 0, 37
+
+[JewelSurface02/PodMesh]
+ColorA=22, 210, 13, 215
+ColorB=7, 104, 0, 37
+
+[TubesFade]
+ColorA=22, 210, 13, 215
+ColorB=7, 104, 0, 37
+
+[TubesQ]
+ColorA=22, 210, 13, 215
+ColorB=7, 104, 0, 37
+
+[EmptyMU]
+ColorA=22, 210, 113, 215
+ColorB=7, 104, 0, 37
+
+[Tube]
+ColorA=22, 210, 13, 215
+ColorB=7, 104, 0, 37
+
+[MemoryHeader]
+ColorA=60, 200, 70, 122
+ColorB=0, 0, 50, 137
+
+[FlatSurfaces]
+ColorA=0, 0, 80, 192
+ColorB=20, 192, 0, 0
+
+[FlatSurfacesSelected]
+ColorA=0, 0, 80, 192
+ColorB=30, 255, 0, 128
+
+[FlatSurfacesMemory]
+ColorA=0, 0, 50, 70
+ColorB=60, 200, 70, 0
+
+[DarkSurfaces]
+ColorA=0, 0, 50, 70
+ColorB=20, 192, 0, 0
+
+[DarkSurfaces2]
+ColorA=0, 0, 50, 70
+ColorB=10, 182, 0, 0
+
+[FlatSurfaces2sided]
+ColorA=0, 0, 50, 100
+ColorB=0, 0, 50, 30
+
+[DetailLegSkin_Inner]
+ColorA=0, 215, 0, 172
+ColorB=0, 0, 50, 0
+
+[Screen]
+ColorA=0, 215, 0, 172
+ColorB=0, 0, 50, 10
+
+[Spout]
+ColorA=0, 215, 0, 172
+ColorB=20, 192, 0, 10
+
+[NavType34]
+ColorA=243, 255, 107, 192
+ColorB=20, 192, 0, 0
+
+[MetaFlatSurfaces]
+ColorA=23, 215, 67, 192
+ColorB=0, 0, 50, 0
+
+[HK_SavedGame_Row01]
+ColorA=23, 255, 17, 192
+ColorB=0, 0, 50, 0
+
+[SavedEgg_Selected]
+ColorA=0, 0, 80, 192
+ColorB=0, 0, 0, 0
+
+[FlatUnselected]
+ColorA=0, 0, 50, 60
+ColorB=0, 0, 0, 0
+
+[Mem_InnerWall_Outer]
+ColorA=23, 255, 17, 192
+ColorB=0, 0, 50, 0
+
+[SavedGameEgg]
+ColorA=23, 255, 17, 192
+ColorB=0, 0, 50, 0
+
+[GameMenuEgg]
+ColorA=23, 255, 17, 192
+ColorB=0, 0, 50, 0
+
+[Shell]
+ColorA=23, 255, 17, 192
+ColorB=0, 0, 50, 0
+
+[Material #133sdsfdsf]
+ColorA=23, 255, 17, 192
+ColorB=0, 0, 50, 0
+
+[IconParts]
+ColorA=2, 2, 55, 152
+ColorB=20, 192, 0, 0
+
+[IconParts1]
+ColorA=2, 2, 55, 152
+ColorB=20, 192, 0, 0
+
+[MU1Pod_HL]
+ColorA=2, 2, 55, 152
+ColorB=20, 192, 0, 0
+
+[MU1Pod]
+ColorA=2, 2, 55, 152
+ColorB=20, 192, 0, 0
+
+[GamePod]
+ColorA=2, 2, 55, 152
+ColorB=20, 192, 0, 0
+
+[GamePodb]
+ColorA=2, 2, 55, 152
+ColorB=20, 192, 0, 0
+
+[JwlSrfc01/InfoPnls]
+ColorA=0, 100, 0, 50
+ColorB=0, 0, 50, 0
+
+[MenuCell]
+ColorA=30, 150, 30, 200
+ColorB=0, 1, 40, 9
+
+[Material #1334]
+Color=11, 32, 0, 192
+
+[XBOXgreendark]
+Color=6, 33, 0, 255
+
+[XBOXgreen]
+Color=19, 200, 24, 255
+
+[GameHilite33]
+Color=221, 208, 120, 178
+
+[Nothing]
+Color=128, 128, 128, 255
+
+[NavType]
+Color=10, 190, 10, 220
+
+[RedType]
+Color=200, 30, 30, 255
+
+[XBoxGreen]
+Color=139, 200, 24, 255
+
+[Type]
+Color=100, 200, 25, 255
+
+[Typesdsafsda]
+Color=255, 255, 255, 179
+
+[Material #133]
+Color=0, 180, 0, 192
+
+[Material #1335]
+Color=0, 0, 80, 200
+
+[Material #133511]
+Color=41, 87, 0, 255
+
+[Material #1336]
+Color=0, 0, 0, 128
+
+[HilightedType]
+Color=10, 190, 10, 255
+
+[XBoxGreenq]
+Color=139, 200, 24, 255
+
+[Black80]
+Color=0, 0, 0, 204
+
+[CellEgg/Partsw]
+Color=10, 10, 200, 166
+
+[CellEgg/Partsz]
+Color=90, 255, 90, 255
+
+[Material #108]
+Color=160, 252, 0, 255
+
+[ItemsType]
+Color=182, 245, 96, 255
+
+[GameHiliteMemory]
+Color=178, 208, 0, 255
+
+[red]
+Color=255, 0, 0, 255
+
+[PanelBacking_01]
+Color=0, 0, 60, 160
+
+[PanelBacking_02]
+Color=0, 0, 60, 160
+
+[PanelBacking_03]
+Color=0, 0, 60, 160
+
+[PanelBacking_04]
+Color=0, 0, 60, 160
+
+[NameBacking]
+Color=1, 8, 0, 255
+
+[ModeBacking]
+Color=1, 8, 0, 255
+
+[SavedGameBacking]
+Color=11, 18, 10, 255
+
+[MemManMetaBacking]
+Color=4, 25, 0, 255
+
+[DarkenBacking]
+Color=4, 50, 0, 255
+
+[TextBacking]
+Color=0, 0, 0, 255
+
+[MetaBacking]
+Color=4, 50, 0, 255
+
+[DarkenBackingDark]
+Color=1, 8, 0, 255
+
+[GameHilite]
+Color=255, 255, 255, 200
+
+[PanelBacking]
+Color=0, 0, 60, 160
+
+[Keyboard]
+ColorA=178, 208, 0, 255
+ColorB=243, 255, 107, 255
+ColorC=25, 225, 0, 34
+ColorD=190, 250, 94, 0
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

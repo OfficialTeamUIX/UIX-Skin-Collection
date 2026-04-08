@@ -1,0 +1,29 @@
+# Xbox Dash Orb Data
+#
+# Dash - Dash
+#
+# 
+#
+
+[OrbInfo]
+Author=BObER
+DateCreated=26.03.05
+Version=1.0
+MadeUsing=3ds max7
+Credits=?
+
+
+[Orb]
+Material=MenuCell
+Scalex=12
+Scaley=12
+Scalez=12
+
+[HD Orbs]
+Material=MenuCell
+Scalex=8
+Scaley=8
+Scalez=8
+
+
+

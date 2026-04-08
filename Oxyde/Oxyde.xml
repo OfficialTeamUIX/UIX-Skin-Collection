@@ -1,0 +1,872 @@
+<?xml version="1.0" encoding="utf-8"?>
+<materials_list skinname="Oxyde" authorname="Kdodubble" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="materials_config.xsd">
+  <Material name="InnerWall_01">
+    <properties>
+      <CInnerWallMat>
+        <color_rgba_side red="243" green="255" blue="107" alpha="192" />
+        <color_rgba_front red="20" green="192" blue="0" alpha="0" />
+      </CInnerWallMat>
+    </properties>
+  </Material>
+  <Material name="InnerWall_02">
+    <properties>
+      <CFalloffMat>
+        <color_rgba_side red="243" green="255" blue="107" alpha="192" />
+        <color_rgba_front red="20" green="192" blue="0" alpha="0" />
+      </CFalloffMat>
+      <flags value="MATINFO_CULL_NONE" />
+    </properties>
+  </Material>
+  <Material name="MetaInfo_Text">
+    <properties>
+      <CMat />
+      <flags value="MATINFO_CULL_NONE" />
+    </properties>
+  </Material>
+  <Material name="NamePanel_Text">
+    <properties>
+      <CMat />
+      <flags value="MATINFO_CULL_NONE" />
+    </properties>
+  </Material>
+  <Material name="GameNameText_01">
+    <properties>
+      <CMat />
+      <flags value="MATINFO_CULL_NONE" />
+    </properties>
+  </Material>
+  <Material name="GameNameText_02">
+    <properties>
+      <CMat />
+      <flags value="MATINFO_CULL_NONE" />
+    </properties>
+  </Material>
+  <Material name="GameNameText_03">
+    <properties>
+      <CMat />
+      <flags value="MATINFO_CULL_NONE" />
+    </properties>
+  </Material>
+  <Material name="GameIcon_01">
+    <properties>
+      <CMat />
+      <flags value="MATINFO_CULL_NONE" />
+    </properties>
+  </Material>
+  <Material name="GameIcon_03">
+    <properties>
+      <CMat />
+      <flags value="MATINFO_CULL_NONE" />
+    </properties>
+  </Material>
+  <Material name="Material #132">
+    <properties>
+      <CMat />
+      <flags value="MATINFO_CULL_NONE" />
+    </properties>
+  </Material>
+  <Material name="u2 info">
+    <properties>
+      <CMat />
+      <flags value="MATINFO_CULL_NONE" />
+    </properties>
+  </Material>
+  <Material name="Material #1334">
+    <properties>
+      <CSolidMat>
+        <color red="11" green="32" blue="0" alpha="192" />
+      </CSolidMat>
+    </properties>
+  </Material>
+  <Material name="XBOXgreendark">
+    <properties>
+      <CSolidMat>
+        <color red="6" green="33" blue="0" alpha="255" />
+      </CSolidMat>
+    </properties>
+  </Material>
+  <Material name="XBOXgreen">
+    <properties>
+      <CSolidMat>
+        <color red="139" green="200" blue="24" alpha="255" />
+      </CSolidMat>
+    </properties>
+  </Material>
+  <Material name="XBoxGreen2">
+    <properties>
+      <CSolidMat>
+        <color red="139" green="200" blue="24" alpha="255" />
+      </CSolidMat>
+    </properties>
+  </Material>
+  <Material name="GameHilite33">
+    <properties>
+      <CSolidMat>
+        <color red="221" green="208" blue="120" alpha="178" />
+      </CSolidMat>
+    </properties>
+  </Material>
+  <Material name="Nothing">
+    <properties>
+      <CSolidMat>
+        <color red="128" green="128" blue="128" alpha="255" />
+      </CSolidMat>
+    </properties>
+  </Material>
+  <Material name="NavType">
+    <properties>
+      <CSolidMat>
+        <color red="190" green="250" blue="94" alpha="178" />
+      </CSolidMat>
+    </properties>
+  </Material>
+  <Material name="RedType">
+    <properties>
+      <CSolidMat>
+        <color red="200" green="30" blue="30" alpha="255" />
+      </CSolidMat>
+    </properties>
+  </Material>
+  <Material name="XBoxGreen">
+    <properties>
+      <CSolidMat>
+        <color red="139" green="200" blue="24" alpha="255" />
+      </CSolidMat>
+    </properties>
+  </Material>
+  <Material name="Type">
+    <properties>
+      <CSolidMat>
+        <color red="100" green="200" blue="25" alpha="255" />
+      </CSolidMat>
+    </properties>
+  </Material>
+  <Material name="Typesdsafsda">
+    <properties>
+      <CSolidMat>
+        <color red="255" green="255" blue="255" alpha="179" />
+      </CSolidMat>
+    </properties>
+  </Material>
+  <Material name="Material #133">
+    <properties>
+      <CSolidMat>
+        <color red="0" green="0" blue="0" alpha="192" />
+      </CSolidMat>
+    </properties>
+  </Material>
+  <Material name="Material #1335">
+    <properties>
+      <CSolidMat>
+        <color red="76" green="162" blue="0" alpha="200" />
+      </CSolidMat>
+    </properties>
+  </Material>
+  <Material name="Material #133511">
+    <properties>
+      <CSolidMat>
+        <color red="41" green="87" blue="0" alpha="255" />
+      </CSolidMat>
+    </properties>
+  </Material>
+  <Material name="Material #1336">
+    <properties>
+      <CSolidMat>
+        <color red="0" green="0" blue="0" alpha="128" />
+      </CSolidMat>
+    </properties>
+  </Material>
+  <Material name="HilightedType">
+    <properties>
+      <CSolidMat>
+        <color red="3" green="44" blue="0" alpha="255" />
+      </CSolidMat>
+    </properties>
+  </Material>
+  <Material name="XBoxGreenq">
+    <properties>
+      <CSolidMat>
+        <color red="139" green="200" blue="24" alpha="255" />
+      </CSolidMat>
+    </properties>
+  </Material>
+  <Material name="Black80">
+    <properties>
+      <CSolidMat>
+        <color red="0" green="0" blue="0" alpha="204" />
+      </CSolidMat>
+    </properties>
+  </Material>
+  <Material name="CellEgg/Partsw">
+    <properties>
+      <CSolidMat>
+        <color red="77" green="224" blue="57" alpha="166" />
+      </CSolidMat>
+      <flags value="MATINFO_CULL_NONE" />
+    </properties>
+  </Material>
+  <Material name="CellEgg/Partsz">
+    <properties>
+      <CSolidMat>
+        <color red="170" green="170" blue="170" alpha="255" />
+      </CSolidMat>
+      <flags value="MATINFO_CULL_NONE" />
+    </properties>
+  </Material>
+  <Material name="Material #108">
+    <properties>
+      <CSolidMat>
+        <color red="160" green="252" blue="0" alpha="255" />
+      </CSolidMat>
+      <flags value="MATINFO_CULL_NONE" />
+    </properties>
+  </Material>
+  <Material name="ItemsType">
+    <properties>
+      <CSolidMat>
+        <color red="182" green="245" blue="96" alpha="255" />
+      </CSolidMat>
+      <flags value="MATINFO_CULL_NONE" />
+    </properties>
+  </Material>
+  <Material name="GameHiliteMemory">
+    <properties>
+      <CSolidMat>
+        <color red="178" green="208" blue="0" alpha="255" />
+      </CSolidMat>
+    </properties>
+  </Material>
+  <Material name="red">
+    <properties>
+      <CSolidMat>
+        <color red="255" green="0" blue="0" alpha="255" />
+      </CSolidMat>
+    </properties>
+  </Material>
+  <Material name="FlatSurfaces">
+    <properties>
+      <CFalloffMat>
+        <color_rgba_side red="243" green="255" blue="107" alpha="192" />
+        <color_rgba_front red="20" green="192" blue="0" alpha="0" />
+      </CFalloffMat>
+    </properties>
+  </Material>
+  <Material name="FlatSurfacesSelected">
+    <properties>
+      <CFalloffMat>
+        <color_rgba_side red="243" green="255" blue="107" alpha="192" />
+        <color_rgba_front red="30" green="255" blue="0" alpha="128" />
+      </CFalloffMat>
+    </properties>
+  </Material>
+  <Material name="FlatSurfacesMemory">
+    <properties>
+      <CFalloffMat>
+        <color_rgba_side red="243" green="255" blue="107" alpha="192" />
+        <color_rgba_front red="30" green="160" blue="0" alpha="128" />
+      </CFalloffMat>
+    </properties>
+  </Material>
+  <Material name="DarkSurfaces">
+    <properties>
+      <CFalloffMat>
+        <color_rgba_side red="203" green="205" blue="85" alpha="90" />
+        <color_rgba_front red="20" green="192" blue="0" alpha="0" />
+      </CFalloffMat>
+    </properties>
+  </Material>
+  <Material name="DarkSurfaces2">
+    <properties>
+      <CFalloffMat>
+        <color_rgba_side red="203" green="205" blue="85" alpha="90" />
+        <color_rgba_front red="10" green="100" blue="0" alpha="0" />
+      </CFalloffMat>
+    </properties>
+  </Material>
+  <Material name="FlatSurfaces2sided">
+    <properties>
+      <CFalloffMat>
+        <color_rgba_side red="243" green="255" blue="107" alpha="192" />
+        <color_rgba_front red="20" green="192" blue="0" alpha="0" />
+      </CFalloffMat>
+      <flags value="MATINFO_CULL_NONE" />
+    </properties>
+  </Material>
+  <Material name="DetailLegSkin_Inner">
+    <properties>
+      <CFalloffMat>
+        <color_rgba_side red="243" green="255" blue="107" alpha="192" />
+        <color_rgba_front red="20" green="192" blue="0" alpha="0" />
+      </CFalloffMat>
+    </properties>
+  </Material>
+  <Material name="Screen">
+    <properties>
+      <CFalloffMat>
+        <color_rgba_side red="243" green="255" blue="107" alpha="192" />
+        <color_rgba_front red="20" green="192" blue="0" alpha="0" />
+      </CFalloffMat>
+      <flags value="MATINFO_CULL_NONE" />
+    </properties>
+  </Material>
+  <Material name="Spout">
+    <properties>
+      <CFalloffMat>
+        <color_rgba_side red="243" green="255" blue="107" alpha="192" />
+        <color_rgba_front red="20" green="192" blue="0" alpha="0" />
+      </CFalloffMat>
+    </properties>
+  </Material>
+  <Material name="NavType34">
+    <properties>
+      <CFalloffMat>
+        <color_rgba_side red="243" green="255" blue="107" alpha="192" />
+        <color_rgba_front red="20" green="192" blue="0" alpha="0" />
+      </CFalloffMat>
+    </properties>
+  </Material>
+  <Material name="MetaFlatSurfaces">
+    <properties>
+      <CFalloffMat>
+        <color_rgba_side red="243" green="255" blue="107" alpha="192" />
+        <color_rgba_front red="20" green="192" blue="0" alpha="0" />
+      </CFalloffMat>
+    </properties>
+  </Material>
+  <Material name="SC_SavedGame_Row01">
+    <properties>
+      <CFalloffMat>
+        <color_rgba_side red="243" green="255" blue="107" alpha="192" />
+        <color_rgba_front red="20" green="192" blue="0" alpha="0" />
+      </CFalloffMat>
+    </properties>
+  </Material>
+  <Material name="HK_SavedGame_Row01">
+    <properties>
+      <CFalloffMat>
+        <color_rgba_side red="243" green="255" blue="107" alpha="192" />
+        <color_rgba_front red="20" green="192" blue="0" alpha="0" />
+      </CFalloffMat>
+    </properties>
+  </Material>
+  <Material name="SavedEgg_Selected">
+    <properties>
+      <CFalloffMat>
+        <color_rgba_side red="243" green="255" blue="107" alpha="192" />
+        <color_rgba_front red="20" green="192" blue="0" alpha="0" />
+      </CFalloffMat>
+    </properties>
+  </Material>
+  <Material name="FlatUnselected">
+    <properties>
+      <CFalloffMat>
+        <color_rgba_side red="243" green="255" blue="107" alpha="192" />
+        <color_rgba_front red="20" green="192" blue="0" alpha="0" />
+      </CFalloffMat>
+    </properties>
+  </Material>
+  <Material name="Mem_InnerWall_Outer">
+    <properties>
+      <CFalloffMat>
+        <color_rgba_side red="243" green="255" blue="107" alpha="192" />
+        <color_rgba_front red="20" green="192" blue="0" alpha="0" />
+      </CFalloffMat>
+    </properties>
+  </Material>
+  <Material name="SavedGameEgg">
+    <properties>
+      <CFalloffMat>
+        <color_rgba_side red="243" green="255" blue="107" alpha="192" />
+        <color_rgba_front red="20" green="192" blue="0" alpha="0" />
+      </CFalloffMat>
+    </properties>
+  </Material>
+  <Material name="GameMenuEgg">
+    <properties>
+      <CFalloffMat>
+        <color_rgba_side red="243" green="255" blue="107" alpha="192" />
+        <color_rgba_front red="20" green="192" blue="0" alpha="0" />
+      </CFalloffMat>
+    </properties>
+  </Material>
+  <Material name="Shell">
+    <properties>
+      <CFalloffMat>
+        <color_rgba_side red="243" green="255" blue="107" alpha="192" />
+        <color_rgba_front red="20" green="192" blue="0" alpha="0" />
+      </CFalloffMat>
+    </properties>
+  </Material>
+  <Material name="Material #133sdsfdsf">
+    <properties>
+      <CFalloffMat>
+        <color_rgba_side red="243" green="255" blue="107" alpha="192" />
+        <color_rgba_front red="20" green="192" blue="0" alpha="0" />
+      </CFalloffMat>
+    </properties>
+  </Material>
+  <Material name="IconParts">
+    <properties>
+      <CFalloffMat>
+        <color_rgba_side red="243" green="255" blue="107" alpha="192" />
+        <color_rgba_front red="20" green="192" blue="0" alpha="0" />
+      </CFalloffMat>
+      <flags value="MATINFO_CULL_NONE" />
+    </properties>
+  </Material>
+  <Material name="IconParts1">
+    <properties>
+      <CFalloffMat>
+        <color_rgba_side red="243" green="255" blue="107" alpha="192" />
+        <color_rgba_front red="20" green="192" blue="0" alpha="0" />
+      </CFalloffMat>
+    </properties>
+  </Material>
+  <Material name="MU1Pod_HL">
+    <properties>
+      <CFalloffMat>
+        <color_rgba_side red="243" green="255" blue="107" alpha="192" />
+        <color_rgba_front red="20" green="192" blue="0" alpha="0" />
+      </CFalloffMat>
+    </properties>
+  </Material>
+  <Material name="MU1Pod">
+    <properties>
+      <CFalloffMat>
+        <color_rgba_side red="243" green="255" blue="107" alpha="192" />
+        <color_rgba_front red="20" green="192" blue="0" alpha="0" />
+      </CFalloffMat>
+    </properties>
+  </Material>
+  <Material name="GamePodb">
+    <properties>
+      <CFalloffMat>
+        <color_rgba_side red="243" green="255" blue="107" alpha="192" />
+        <color_rgba_front red="20" green="192" blue="0" alpha="0" />
+      </CFalloffMat>
+      <flags value="MATINFO_CULL_NONE" />
+    </properties>
+  </Material>
+  <Material name="GamePod">
+    <properties>
+      <CFalloffMat>
+        <color_rgba_side red="243" green="255" blue="107" alpha="192" />
+        <color_rgba_front red="20" green="192" blue="0" alpha="0" />
+      </CFalloffMat>
+    </properties>
+  </Material>
+  <Material name="JwlSrfc01/InfoPnls">
+    <properties>
+      <CFalloffMat>
+        <color_rgba_side red="243" green="255" blue="107" alpha="192" />
+        <color_rgba_front red="20" green="192" blue="0" alpha="0" />
+      </CFalloffMat>
+    </properties>
+  </Material>
+  <Material name="MenuCell">
+    <properties>
+      <CFalloffMat>
+        <color_rgba_side red="243" green="255" blue="107" alpha="192" />
+        <color_rgba_front red="20" green="192" blue="0" alpha="0" />
+      </CFalloffMat>
+    </properties>
+  </Material>
+  <Material name="Wireframe">
+    <properties>
+      <CFalloffTex>
+        <color_rgba_side red="125" green="198" blue="34" alpha="100" />
+        <color_rgba_front red="125" green="198" blue="34" alpha="0" />
+      </CFalloffTex>
+    </properties>
+  </Material>
+  <Material name="Tubes">
+    <properties>
+      <CFalloffMat>
+        <color_rgba_side red="242" green="250" blue="153" alpha="215" />
+        <color_rgba_front red="7" green="104" blue="0" alpha="37" />
+      </CFalloffMat>
+      <flags value="MATINFO_CULL_NONE" />
+    </properties>
+  </Material>
+  <Material name="JewelSurface02/PodMesh">
+    <properties>
+      <CFalloffMat>
+        <color_rgba_side red="242" green="250" blue="153" alpha="215" />
+        <color_rgba_front red="7" green="104" blue="0" alpha="37" />
+      </CFalloffMat>
+    </properties>
+  </Material>
+  <Material name="TubesFade">
+    <properties>
+      <CFalloffMat>
+        <color_rgba_side red="242" green="250" blue="153" alpha="215" />
+        <color_rgba_front red="7" green="104" blue="0" alpha="37" />
+      </CFalloffMat>
+      <flags value="MATINFO_CULL_NONE" />
+    </properties>
+  </Material>
+  <Material name="TubesQ">
+    <properties>
+      <CFalloffMat>
+        <color_rgba_side red="242" green="250" blue="153" alpha="215" />
+        <color_rgba_front red="7" green="104" blue="0" alpha="37" />
+      </CFalloffMat>
+    </properties>
+  </Material>
+  <Material name="EmptyMU">
+    <properties>
+      <CFalloffMat>
+        <color_rgba_side red="242" green="250" blue="153" alpha="215" />
+        <color_rgba_front red="7" green="104" blue="0" alpha="37" />
+      </CFalloffMat>
+    </properties>
+  </Material>
+  <Material name="Tube">
+    <properties>
+      <CFalloffMat>
+        <color_rgba_side red="242" green="250" blue="153" alpha="215" />
+        <color_rgba_front red="7" green="104" blue="0" alpha="37" />
+      </CFalloffMat>
+    </properties>
+  </Material>
+  <Material name="MemoryHeader">
+    <properties>
+      <CFalloffMat>
+        <color_rgba_side red="60" green="198" blue="67" alpha="122" />
+        <color_rgba_front red="7" green="104" blue="0" alpha="37" />
+      </CFalloffMat>
+      <flags value="MATINFO_CULL_NONE" />
+    </properties>
+  </Material>
+  <Material name="EggGlow">
+    <properties>
+      <CEggGlowFadeMat>
+        <color_rgba_side red="252" green="255" blue="0" alpha="0" />
+        <color_rgba_front red="254" green="255" blue="188" alpha="228" />
+      </CEggGlowFadeMat>
+    </properties>
+  </Material>
+  <Material name="ButtonGlow">
+    <properties>
+      <CFalloffMat>
+        <color_rgba_side red="252" green="255" blue="0" alpha="0" />
+        <color_rgba_front red="254" green="255" blue="188" alpha="228" />
+      </CFalloffMat>
+    </properties>
+  </Material>
+  <Material name="gradient">
+    <properties>
+      <CFalloffMat>
+        <color_rgba_side red="191" green="255" blue="107" alpha="51" />
+        <color_rgba_front red="0" green="255" blue="18" alpha="0" />
+      </CFalloffMat>
+    </properties>
+  </Material>
+  <Material name="CellWallStructure">
+    <properties>
+      <CFalloffMat>
+        <color_rgba_side red="191" green="255" blue="107" alpha="51" />
+        <color_rgba_front red="0" green="255" blue="18" alpha="0" />
+      </CFalloffMat>
+    </properties>
+  </Material>
+  <Material name="FlatSrfc/PodParts">
+    <properties>
+      <CFalloffMat>
+        <color_rgba_side red="191" green="255" blue="107" alpha="51" />
+        <color_rgba_front red="0" green="255" blue="18" alpha="0" />
+      </CFalloffMat>
+    </properties>
+  </Material>
+  <Material name="Cell_Light">
+    <properties>
+      <CFalloffMat>
+        <color_rgba_side red="191" green="255" blue="107" alpha="51" />
+        <color_rgba_front red="0" green="255" blue="18" alpha="0" />
+      </CFalloffMat>
+    </properties>
+  </Material>
+  <Material name="Cell_Light/LegSkin">
+    <properties>
+      <CFalloffMat>
+        <color_rgba_side red="191" green="255" blue="107" alpha="51" />
+        <color_rgba_front red="0" green="255" blue="18" alpha="0" />
+      </CFalloffMat>
+    </properties>
+  </Material>
+  <Material name="CellEgg/Parts">
+    <properties>
+      <CFalloffMat>
+        <color_rgba_side red="243" green="255" blue="107" alpha="178" />
+        <color_rgba_front red="30" green="255" blue="0" alpha="0" />
+      </CFalloffMat>
+    </properties>
+  </Material>
+  <Material name="GameEgg">
+    <properties>
+      <CFalloffMat>
+        <color_rgba_side red="243" green="255" blue="107" alpha="178" />
+        <color_rgba_front red="30" green="255" blue="0" alpha="0" />
+      </CFalloffMat>
+    </properties>
+  </Material>
+  <Material name="FlatSurfaces2sided3">
+    <properties>
+      <CFalloffMat>
+        <color_rgba_side red="253" green="30" blue="0" alpha="255" />
+        <color_rgba_front red="242" green="28" blue="0" alpha="0" />
+      </CFalloffMat>
+      <flags value="MATINFO_CULL_NONE" />
+    </properties>
+  </Material>
+  <Material name="console_hilite">
+    <properties>
+      <CFalloffMat>
+        <color_rgba_side red="255" green="173" blue="107" alpha="255" />
+        <color_rgba_front red="246" green="255" blue="0" alpha="0" />
+      </CFalloffMat>
+    </properties>
+  </Material>
+  <Material name="TitleIcon">
+    <properties>
+      <CIconMat>
+        <icon height="128" width="128" />
+        <fadein fadein="false" />
+        <binxip binxip="false" />
+        <selimage selimage="false" />
+      </CIconMat>
+    </properties>
+  </Material>
+  <Material name="TitleSoundtrackIcon">
+    <properties>
+      <CIconMat>
+        <icon height="128" width="128" />
+        <fadein fadein="false" />
+        <binxip binxip="true" />
+        <selimage selimage="false" />
+      </CIconMat>
+    </properties>
+  </Material>
+  <Material name="SavedGameIcon">
+    <properties>
+      <CIconMat>
+        <icon height="64" width="64" />
+        <fadein fadein="true" />
+        <binxip binxip="false" />
+        <selimage selimage="false" />
+      </CIconMat>
+    </properties>
+  </Material>
+  <Material name="SoundtrackIcon">
+    <properties>
+      <CIconMat>
+        <icon height="64" width="64" />
+        <fadein fadein="true" />
+        <binxip binxip="true" />
+        <selimage selimage="false" />
+      </CIconMat>
+    </properties>
+  </Material>
+  <Material name="SelectedIcon">
+    <properties>
+      <CIconMat>
+        <icon height="128" width="128" />
+        <fadein fadein="false" />
+        <binxip binxip="false" />
+        <selimage selimage="true" />
+      </CIconMat>
+    </properties>
+  </Material>
+  <Material name="Key">
+    <properties>
+      <CKeyMat>
+        <color_rgba_side red="178" green="208" blue="0" alpha="255" />
+        <color_rgba_front red="243" green="255" blue="107" alpha="255" />
+        <bright bright="false" />
+        <text text="false" />
+      </CKeyMat>
+    </properties>
+  </Material>
+  <Material name="BrightKey">
+    <properties>
+      <CKeyMat>
+        <color_rgba_side red="229" green="229" blue="229" alpha="0" />
+        <color_rgba_front red="229" green="229" blue="229" alpha="255" />
+        <bright bright="true" />
+        <text text="false" />
+      </CKeyMat>
+    </properties>
+  </Material>
+  <Material name="KeyText">
+    <properties>
+      <CKeyMat>
+        <color_rgba_side red="25" green="225" blue="0" alpha="34" />
+        <color_rgba_front red="190" green="250" blue="94" alpha="0" />
+        <bright bright="false" />
+        <text text="true" />
+      </CKeyMat>
+    </properties>
+  </Material>
+  <Material name="EggGlowPulse">
+    <properties>
+      <CEggGlowPulseMat>
+        <color_rgba_side red="252" green="255" blue="0" alpha="0" />
+        <color_rgba_front red="254" green="255" blue="188" alpha="228" />
+      </CEggGlowPulseMat>
+    </properties>
+  </Material>
+  <Material name="Metal_Chrome">
+    <properties>
+      <CAnisoMat>
+        <color_rgba_side red="229" green="229" blue="229" alpha="0" />
+        <color_rgba_front red="229" green="229" blue="229" alpha="255" />
+      </CAnisoMat>
+    </properties>
+  </Material>
+  <Material name="Tvbox">
+    <properties>
+      <CAnisoMat>
+        <color_rgba_side red="229" green="229" blue="229" alpha="0" />
+        <color_rgba_front red="229" green="229" blue="229" alpha="255" />
+      </CAnisoMat>
+    </properties>
+  </Material>
+  <Material name="AudioCD">
+    <properties>
+      <CAnisoMat>
+        <color_rgba_side red="229" green="229" blue="229" alpha="40" />
+        <color_rgba_front red="229" green="229" blue="229" alpha="180" />
+      </CAnisoMat>
+    </properties>
+  </Material>
+  <Material name="PanelBacking_01">
+    <properties>
+      <CBackingMat>
+        <color red="4" green="20" blue="0" alpha="255" />
+      </CBackingMat>
+    </properties>
+  </Material>
+  <Material name="PanelBacking_02">
+    <properties>
+      <CBackingMat>
+        <color red="0" green="0" blue="0" alpha="255" />
+      </CBackingMat>
+    </properties>
+  </Material>
+  <Material name="PanelBacking_03">
+    <properties>
+      <CBackingMat>
+        <color red="4" green="20" blue="0" alpha="240" />
+      </CBackingMat>
+    </properties>
+  </Material>
+  <Material name="PanelBacking_04">
+    <properties>
+      <CBackingMat>
+        <color red="14" green="46" blue="7" alpha="255" />
+      </CBackingMat>
+    </properties>
+  </Material>
+  <Material name="NameBacking">
+    <properties>
+      <CBackingMat>
+        <color red="0" green="1" blue="8" alpha="255" />
+      </CBackingMat>
+    </properties>
+  </Material>
+  <Material name="ModeBacking">
+    <properties>
+      <CBackingMat>
+        <color red="1" green="8" blue="0" alpha="255" />
+      </CBackingMat>
+    </properties>
+  </Material>
+  <Material name="SavedGameBacking">
+    <properties>
+      <CBackingMat>
+        <color red="11" green="18" blue="10" alpha="255" />
+      </CBackingMat>
+    </properties>
+  </Material>
+  <Material name="MemManMetaBacking">
+    <properties>
+      <CBackingMat>
+        <color red="4" green="25" blue="0" alpha="255" />
+      </CBackingMat>
+    </properties>
+  </Material>
+  <Material name="DarkenBacking">
+    <properties>
+      <CBackingMat>
+        <color red="4" green="50" blue="0" alpha="255" />
+      </CBackingMat>
+      <flags value="MATINFO_CULL_NONE" />
+      <flags value="MATINFO_RADIAL_EDGE_ALPHA" />
+    </properties>
+  </Material>
+  <Material name="TextBacking">
+    <properties>
+      <CBackingMat>
+        <color red="0" green="0" blue="0" alpha="255" />
+      </CBackingMat>
+      <flags value="MATINFO_CULL_NONE" />
+      <flags value="MATINFO_RADIAL_ALPHA" />
+    </properties>
+  </Material>
+  <Material name="MetaBacking">
+    <properties>
+      <CBackingMat>
+        <color red="4" green="50" blue="0" alpha="255" />
+      </CBackingMat>
+      <flags value="MATINFO_CULL_NONE" />
+      <flags value="MATINFO_RADIAL_ALPHA" />
+    </properties>
+  </Material>
+  <Material name="DarkenBackingDark">
+    <properties>
+      <CBackingMat>
+        <color red="1" green="8" blue="0" alpha="255" />
+      </CBackingMat>
+      <flags value="MATINFO_CULL_NONE" />
+      <flags value="MATINFO_RADIAL_ALPHA" />
+    </properties>
+  </Material>
+  <Material name="GameHilite">
+    <properties>
+      <CModulateTextureMat>
+        <color red="255" green="255" blue="255" alpha="255" />
+      </CModulateTextureMat>
+      <flags value="MATINFO_CULL_NONE" />
+    </properties>
+  </Material>
+  <Material name="equalizer">
+    <properties>
+      <CMaskTextureMat />
+      <flags value="MATINFO_RADIAL_AV_ALPHA" />
+    </properties>
+  </Material>
+  <Material name="MainMenuOrb">
+    <properties>
+      <CMaskTextureMat />
+      <flags value="MATINFO_RADIAL_EDGE_MAIN_ALPHA" />
+    </properties>
+  </Material>
+  <Material name="ReflectSurface">
+    <properties>
+      <CReflectMat />
+    </properties>
+  </Material>
+  <Material name="PanelBacking">
+    <properties>
+      <CModulateTextureMat>
+        <color red="4" green="20" blue="0" alpha="255" />
+      </CModulateTextureMat>
+      <flags value="MATINFO_CULL_NONE" />
+    </properties>
+  </Material>
+  <Material name="Material #10822">
+    <properties>
+      <CFreeSpaceMat />
+    </properties>
+  </Material>
+</materials_list>

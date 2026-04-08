@@ -1,0 +1,192 @@
+paste this code at the very top of the menu's xip you want em in - ie for mainmenu bg meshes you would paste this in mainmenu.xip/default.xap. rename the bg mesh you want to use to "Backing_dna.xm" insert in xip and save.
+.........................
+
+DEF theDNA1 Transform
+{
+
+children
+[
+Spinner
+
+              {
+                rpm -3
+                axis 0 1 0
+                children
+                [
+
+DEF DNA1 Transform
+              {
+                  children
+                  [
+                      Shape
+                      {
+                          appearance Appearance
+                          {
+                              material MaxMaterial
+                              {
+                                  name "MenuCell"
+                              }
+                          }
+                          geometry DEF DNA1_Mesh Mesh { url "Backing_dna.xm" }
+                      }
+                  ]
+
+translation 0 0 0
+              }
+
+DEF DNAString1 Transform
+              {
+                  children
+                  [
+                      Shape
+                      {
+                          appearance Appearance
+                          {
+                              material MaxMaterial
+                              {
+                                  name "FlatSrfc/PodParts"
+                              }
+                          }
+                          geometry DEF DNAString1_Mesh Mesh { url "Backing_dna_SIDES.xm" }
+                      }
+                  ]
+translation 0 0 0
+
+              }
+]
+}
+]
+scale 12 12 12 
+rotation 0 0 .5 0.1745330
+//translation -4400 0 -5100
+translation -5400 0 -5100
+}
+
+
+
+DEF theDNA3 Transform
+{
+children
+[
+
+Spinner
+              {
+                rpm -3
+                axis 0 1 0
+                children
+                [
+
+DEF DNA3 Transform
+              {
+                  children
+                  [
+                      Shape
+                      {
+                          appearance Appearance
+                          {
+                              material MaxMaterial
+                              {
+                                  name "MenuCell"
+                              }
+                          }
+                          geometry DEF DNA3_Mesh Mesh { url "Backing_dna.xm" }
+                      }
+                  ]
+
+translation 0 0 0
+              }
+
+DEF DNAString3 Transform
+              {
+                  children
+                  [
+
+
+                      Shape
+                      {
+                          appearance Appearance
+                          {
+                              material MaxMaterial
+                              {
+                                  name "FlatSrfc/PodParts"
+                              }
+                          }
+                          geometry DEF DNAString3_Mesh Mesh { url "Backing_dna_SIDES.xm" }
+                      }
+
+
+                  ]
+translation 0 0 0
+
+              }
+]
+                      }
+
+
+]
+scale 11 11 11 
+rotation 0 0 1 -.523599
+translation 0 0 -5000
+}
+
+
+
+DEF theDNA5 Transform
+{
+children
+[
+Spinner
+              {
+                rpm -3
+                axis 0 1 0
+                children
+                [
+
+DEF DNA5 Transform
+              {
+                  children
+                  [
+                      Shape
+                      {
+                          appearance Appearance
+                          {
+                              material MaxMaterial
+                              {
+                                  name "MenuCell"
+                              }
+                          }
+                          geometry DEF DNA5_Mesh Mesh { url "Backing_dna.xm" }
+                      }
+                  ]
+
+translation 0 0 0
+              }
+
+DEF DNAString5 Transform
+              {
+                  children
+                  [
+                      Shape
+                      {
+                          appearance Appearance
+                          {
+                              material MaxMaterial
+                              {
+                                  name "FlatSrfc/PodParts"
+                              }
+                          }
+                          geometry DEF DNAString5_Mesh Mesh { url "Backing_dna_SIDES.xm" }
+                      }
+                  ]
+translation 0 0 0
+
+              }
+]
+}
+
+]
+scale 11 11 11
+rotation 0 0 .3 -0.1745330
+//translation 3000 0 -5100
+translation 4000 0 -5100
+} 

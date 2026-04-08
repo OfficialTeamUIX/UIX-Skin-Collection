@@ -1,0 +1,4 @@
+you will need winxip (get from xbins) and notepad or similar.
+
+open the .xips with winxip to extract/add files.  open/edit the .xap files with a text editor.
+

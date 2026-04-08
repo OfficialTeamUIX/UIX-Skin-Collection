@@ -1,0 +1,16 @@
+All of the images were creaded by Odb718 for use with User Interfaces X
+Simply pick out the color of the skin you'd like to update the xbox4.xbx
+ of and rename the UIX4.xbx to xbox4.xbx and FTP it over to the skin's 
+ folder.
+The only color UIX4.xbx not shown is Orange.
+If you're not sure wich UIX4.xbx is wich color....  you are an idiot....
+
+Odb718
+
+P
+E
+A
+C
+E
+!
+ 

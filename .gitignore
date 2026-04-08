@@ -1,0 +1,8 @@
+.DS_Store
+.claude/
+_staging_*/
+*.tmp
+*.temp
+*.bak
+*~
+Thumbs.db
